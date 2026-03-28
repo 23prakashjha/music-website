@@ -1,0 +1,17 @@
+{
+  "name": "soundwave",
+  "version": "1.0.0",
+  "description": "Soundwave - A modern music streaming platform",
+  "private": true,
+  "scripts": {
+    "install:all": "npm install && cd backend && npm install && cd ../frontend && npm install",
+    "dev:backend": "cd backend && npm run dev",
+    "dev:frontend": "cd frontend && npm run dev",
+    "build": "cd frontend && npm run build",
+    "start:backend": "cd backend && npm start",
+    "start:frontend": "cd frontend && npm run preview"
+  },
+  "keywords": ["music", "streaming", "react", "nodejs", "mongodb"],
+  "author": "",
+  "license": "MIT"
+}
